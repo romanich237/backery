@@ -6,8 +6,17 @@ function save(){localStorage.setItem("bakeryCart",JSON.stringify(cart));renderCa
 function renderProducts(filter="all"){
   $("products").innerHTML=products.filter(p=>filter==="all"||p.category===filter).map(p=>'<article class="product"><img src="'+p.image+'" alt="'+p.name+'"><div><h3>'+p.name+'</h3><p>'+p.desc+'</p><div class="product-bottom">'+money(p.price)+'<button data-add="'+p.id+'">+</button></div></div></article>').join("");
 }
+let previousCartCount = -1;
 function renderCart(){
-  $("count").textContent=cart.reduce((n,p)=>n+p.qty,0);
+  const count = cart.reduce((n,p)=>n+p.qty,0);
+  $("count").textContent=count;
+  $("count").setAttribute("aria-label",count+" товаров");
+  if(count!==previousCartCount){
+    $("count").classList.remove("changed");
+    void $("count").offsetWidth;
+    $("count").classList.add("changed");
+    previousCartCount=count;
+  }
   $("cart-items").innerHTML=cart.map(p=>'<div class="line"><span>'+p.name+' × '+p.qty+'</span><b>'+money(p.price*p.qty)+'</b><button data-remove="'+p.id+'">−</button></div>').join("");
   $("total").textContent="Итого: "+money(cart.reduce((n,p)=>n+p.price*p.qty,0));
 }
