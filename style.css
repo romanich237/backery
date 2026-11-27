@@ -86,9 +86,13 @@ body,button,input,select,h1,h2,h3,.brand{font-family:Arial,Helvetica,sans-serif}
 
 /* Плавающая кнопка корзины */
 #cart-fab {
-  position: fixed;
-  right: 24px;
-  bottom: 24px;
+  position: fixed !important;
+  left: auto !important;
+  right: 24px !important;
+  top: auto !important;
+  bottom: 24px !important;
+  margin: 0;
+  transform: none;
   z-index: 3;
   display: flex;
   align-items: center;
@@ -139,8 +143,10 @@ body,button,input,select,h1,h2,h3,.brand{font-family:Arial,Helvetica,sans-serif}
 
 @media (max-width: 600px) {
   #cart-fab {
-    right: 16px;
-    bottom: calc(16px + env(safe-area-inset-bottom));
+    left: auto !important;
+    right: max(16px, env(safe-area-inset-right)) !important;
+    top: auto !important;
+    bottom: calc(16px + env(safe-area-inset-bottom)) !important;
     width: 54px;
     height: 54px;
   }
