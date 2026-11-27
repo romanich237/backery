@@ -569,3 +569,52 @@ body,button,input,select,h1,h2,h3,.brand {
   height: 54px;
 }
 }
+
+
+/* Исправление ширины страницы и выравнивания нижних блоков */
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.delivery {
+  width: 100%;
+  padding: 45px 24px;
+}
+
+.delivery > * {
+  display: block;
+  width: 100%;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+footer {
+  width: 100%;
+  max-width: 100%;
+  text-align: center;
+}
+
+/* Корзина всегда закреплена у правого края экрана */
+#cart-fab {
+  position: fixed !important;
+  left: auto !important;
+  right: 20px !important;
+  top: auto !important;
+  bottom: 20px !important;
+  z-index: 1000 !important;
+}
+
+@media (max-width: 600px) {
+  .delivery {
+    padding: 36px 20px;
+  }
+
+  #cart-fab {
+    right: 16px !important;
+    bottom: calc(16px + env(safe-area-inset-bottom)) !important;
+  }
+}
