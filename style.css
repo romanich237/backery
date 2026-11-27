@@ -82,3 +82,66 @@ form .button{width:100%}
 body,button,input,select,h1,h2,h3,.brand{font-family:Arial,Helvetica,sans-serif}
 .hero h1,.section h2,.about h2,.delivery h2{font-family:Arial,Helvetica,sans-serif;font-weight:700;letter-spacing:0}
 .hero small,section small{letter-spacing:0}
+
+
+/* Плавающая кнопка корзины */
+#cart-fab {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #795039;
+  color: #fff;
+  box-shadow: 0 3px 12px #0002;
+  cursor: pointer;
+}
+
+#cart-fab:hover {
+  background: #5e3c2a;
+}
+
+#cart-fab svg {
+  width: 27px;
+  height: 27px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+#cart-fab #count {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 5px;
+  margin: 0;
+  border: 2px solid #fff;
+  border-radius: 20px;
+  background: #b9784d;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  #cart-fab {
+    right: 16px;
+    bottom: calc(16px + env(safe-area-inset-bottom));
+    width: 54px;
+    height: 54px;
+  }
+}
