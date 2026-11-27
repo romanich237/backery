@@ -9,7 +9,7 @@
 </head>
 <body>
 <div class="topline">Свежая выпечка каждый день · Домашние рецепты</div>
-<header><a class="brand" href="#">Бабушкины <b>пироги</b></a><nav><a href="#catalog">Меню</a><a href="#about">О пекарне</a><a href="#delivery">Доставка</a></nav><div><button id="login">Войти</button><button id="cart-open">Корзина <span id="count">0</span></button></div></header>
+<header><a class="brand" href="#">Бабушкины <b>пироги</b></a><nav><a href="#catalog">Меню</a><a href="#about">О пекарне</a><a href="#delivery">Доставка</a></nav><div><button id="login">Войти</button></div></header>
 <main>
 <section class="hero"><div><small>ПЕЧЁМ С ДУШОЙ</small><h1>Тот самый вкус,<br><i>как у бабушки.</i></h1><p>Румяные пироги, простые ингредиенты и рецепты, которые передаются из поколения в поколение.</p><a class="button" href="#catalog">Выбрать пирог →</a></div><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1100&q=85" alt="Свежая выпечка"></section>
 <section class="intro"><span>✳ Натуральные продукты</span><span>⌂ Домашние рецепты</span><span>♡ Готовим под заказ</span><span>↗ Бережная доставка</span></section>
@@ -18,7 +18,7 @@
 <section id="delivery" class="delivery"><small>КАК ВСЁ УСТРОЕНО</small><h2>От печи до вашего стола</h2><p>Выберите пироги, добавьте их в корзину и оставьте адрес доставки. Мы подготовим заказ и свяжемся с вами.</p></section>
 </main>
 <footer>Бабушкины пироги · Домашняя выпечка с теплом и заботой · © 2026</footer>
-<div id="shade"></div><aside id="cart"><button class="close" id="cart-close">×</button><h2>Корзина</h2><div id="cart-items"></div><p id="total"></p><button class="button" id="checkout">Оформить заказ</button></aside>
+<button id="cart-fab" type="button" aria-label="Открыть корзину"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 1.9-1.4L22 8H6"/><circle cx="10" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/></svg><span id="count">0</span></button><div id="shade"></div><aside id="cart"><button class="close" id="cart-close">×</button><h2>Корзина</h2><div id="cart-items"></div><p id="total"></p><button class="button" id="checkout">Оформить заказ</button></aside>
 <div id="modal"><button class="close" id="modal-close">×</button><h2 id="modal-title">Оформление заказа</h2><form id="order-form"><label>Имя<input id="customer" required></label><label>Телефон<input id="phone" required></label><label>Адрес<input id="address" required></label><label>Время доставки<select id="time"><option>Как можно скорее</option><option>Сегодня, 15:00–17:00</option><option>Сегодня, 17:00–19:00</option><option>Завтра, 10:00–12:00</option></select></label><label>Оплата<select id="payment"><option>При получении</option><option>Демо-оплата картой</option></select></label><button class="button">Подтвердить заказ</button></form></div>
 <script src="data.js"></script><script src="app.js"></script>
 </body></html>
