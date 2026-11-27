@@ -1,6 +1,19 @@
 const products=window.BAKERY_PRODUCTS||[];
 let cart=JSON.parse(localStorage.getItem("bakeryCart")||"[]");
 const $=id=>document.getElementById(id);
+const cartButton = $("cart-fab");
+
+if (cartButton) {
+  document.body.appendChild(cartButton);
+
+  cartButton.style.setProperty("position", "fixed", "important");
+  cartButton.style.setProperty("left", "auto", "important");
+  cartButton.style.setProperty("right", "20px", "important");
+  cartButton.style.setProperty("top", "auto", "important");
+  cartButton.style.setProperty("bottom", "20px", "important");
+  cartButton.style.setProperty("z-index", "1000", "important");
+}
+
 const money=n=>n.toLocaleString("ru-RU")+" ₽";
 function save(){localStorage.setItem("bakeryCart",JSON.stringify(cart));renderCart()}
 function renderProducts(filter="all"){
