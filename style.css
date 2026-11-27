@@ -8,7 +8,10 @@ header{max-width:1100px;height:76px;margin:auto;padding:0 24px;display:flex;alig
 nav,header>div{display:flex;align-items:center;gap:22px}
 nav a,header button{color:#51483f;text-decoration:none;font:14px Arial,sans-serif;background:none;border:0;cursor:pointer}
 nav a:hover,header button:hover{color:#9b603c}
-#count{display:inline-block;background:#eee5dc;border-radius:20px;padding:2px 8px;margin-left:4px}
+#count{display:inline-flex;align-items:center;justify-content:center;min-width:23px;height:23px;padding:0 6px;margin-left:5px;border-radius:50%;background:#795039;color:#fff;font-size:12px;font-weight:700;line-height:1}
+#count.changed{animation:cart-pop .22s ease}
+@keyframes cart-pop{0%{transform:scale(.8)}60%{transform:scale(1.18)}100%{transform:scale(1)}}
+#cart-open{display:inline-flex;align-items:center;gap:3px}
 .hero{max-width:1100px;margin:0 auto;padding:64px 24px;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
 .hero small,section small{color:#9b603c;font-size:11px;font-weight:700;letter-spacing:.08em}
 .hero h1{font-size:48px;line-height:1.15;font-weight:700;margin:16px 0}
