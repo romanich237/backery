@@ -618,3 +618,55 @@ footer {
     bottom: calc(16px + env(safe-area-inset-bottom)) !important;
   }
 }
+
+
+/* Выравнивание блока доставки */
+.delivery {
+  width: 100%;
+  padding: 45px 24px;
+}
+
+.delivery > small,
+.delivery > h2,
+.delivery > p {
+  display: block;
+  width: 100%;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.delivery > h2 {
+  margin-top: 10px;
+  margin-bottom: 12px;
+}
+
+.delivery > p {
+  max-width: 1000px;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+@media (max-width: 600px) {
+  .delivery {
+    padding: 36px 20px;
+  }
+}
+
+/* Кнопка корзины: полностью видна в правом нижнем углу */
+#cart-fab {
+  position: fixed !important;
+  inset: auto 28px 28px auto !important;
+  width: 58px;
+  height: 58px;
+  z-index: 9999 !important;
+  border-radius: 50%;
+}
+
+@media (max-width: 600px) {
+  #cart-fab {
+    right: 18px !important;
+    bottom: calc(24px + env(safe-area-inset-bottom)) !important;
+  }
+}
