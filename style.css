@@ -75,3 +75,7 @@ form .button{width:100%}
   .product p{font-size:12px}
   .product img{height:125px}
 }
+/* Обычные системные шрифты */
+body,button,input,select,h1,h2,h3,.brand{font-family:Arial,Helvetica,sans-serif}
+.hero h1,.section h2,.about h2,.delivery h2{font-family:Arial,Helvetica,sans-serif;font-weight:700;letter-spacing:0}
+.hero small,section small{letter-spacing:0}
